@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Single Recipe || Final</title>
+    <!-- favicon -->
+    <link rel="shortcut icon" href="{{ url_for('static', filename='./assets/favicon.ico') }}" type="image/x-icon" />
+    <!-- normalize -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='normalize.css') }}" />
+    <!-- font-awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/css/all.min.css" />
+    <!-- main css -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='main.css') }}" />
+</head>
+
+<body>
+    <!-- nav  -->
+    <nav class="navbar">
+        <div class="nav-center">
+            <div class="nav-header">
+                <a href="{{ url_for('ind') }}" class="nav-logo">
+                    <!-- <img src="images/logo.jpg" alt="simply recipes" /> -->
+                    <a href="#" id="logo">YogAI</a>
+                </a>
+                <button class="nav-btn btn">
+                    <i class="fas fa-align-justify"></i>
+                </button>
+            </div>
+            <div class="nav-links">
+                <a href="{{ url_for('ind') }}" class="nav-link"> home </a>
+
+
+
+            </div>
+        </div>
+    </nav>
+    <!-- end of nav -->
+    <main class="page">
+        <div class="recipe-page">
+            <section class="recipe-hero">
+                <img src="{{ url_for('static', filename='images/intermediate/bow.jpg') }}" class="img recipe-hero-img" />
+                <article class="recipe-info">
+                    <h2>Dhanurasana</h2>
+                    <p>
+                        Bow Pose (Dhanurasana) is an intermediate yoga pose similar to a backbend. It’s one of the 12 basic Hatha Yoga poses. By lifting your torso up and backward, the chest is opened and the back is deeply stretched. This pose is a great way to deeply stretch the back after a long day of hunching over.
+                    </p>
+                    
+                </article>
+            </section>
+            <!-- content -->
+            <section class="recipe-content">
+                <article>
+                    <h4>instructions</h4>
+                    <!-- single instruction -->
+                    <div class="single-instruction">
+                        <header>
+                            <p>step 1</p>
+                            <div></div>
+                        </header>
+                        <p>
+                            Lie flat on your stomach. Keep your chin on the mat and your hands at your sides. Your hands should be palm up.
+                        </p>
+                    </div>
+                    <!-- end of single instruction -->
+                    <!-- single instruction -->
+                    <div class="single-instruction">
+                        <header>
+                            <p>step 2</p>
+                            <div></div>
+                        </header>
+                        <p>
+                            Exhale while you bend your knees. Bring your heels as close as you can to your buttocks. Your knees should be hip-width apart                        </p>
+                    </div>
+                    <!-- end of single instruction -->
+                    <!-- single instruction -->
+                    <div class="single-instruction">
+                        <header>
+                            <p>step 3</p>
+                            <div></div>
+                        </header>
+                        <p>
+                            Lift your hands and take hold of your ankles. Be sure to grab the ankle and not the top part of the feet. Your fingers should wrap around the ankles, but your thumb does not. Keep your toes pointed.                        </p>
+                    </div>
+                    <div class="single-instruction">
+                        <header>
+                            <p>step 4</p>
+                            <div></div>
+                        </header>
+                        <p>
+                            Inhale and lift the heels away from the buttocks, keeping a hold of your ankles. Simultaneously, lift your head, chest, and thighs away from the mat. As you lift, rotate your shoulders safely and comfortably. At this point, only your core should touch the mat, while the rest of your body is lifted towards the ceiling.
+                        </p>
+                    </div>
+                    <div class="single-instruction">
+                        <header>
+                            <p>step 5</p>
+                            <div></div>
+                        </header>
+                        <p>
+                            Draw your tailbone into the mat to deepen the stretch. You should feel the stretch in your back as the weight and balance shifts to your core. Your chest and shoulders should feel open.                        </p>
+                    </div>
+                    <div class="single-instruction">
+                        <header>
+                            <p>step 6</p>
+                            <div></div>
+                        </header>
+                        <p>
+                            Look straight ahead and hold the pose for about 15 seconds while you focus on stretching, breathing, and balancing.
+                        </p>
+                    </div>
+                    <div class="single-instruction">
+                        <header>
+                            <p>step 7</p>
+                            <div></div>
+                        </header>
+                        <p>
+                            Exhale and release the pose. Lower your head, chest, thighs, and feet back towards the mat. Let go of your ankles and return to your hands to your side. Relax for a few seconds and repeat the pose as needed or continue to your next pose.
+                        </p>
+                    </div>
+
+                    <!-- end of single instruction -->
+                </article>
+                <article class="second-column">
+                    <div>
+                        <h4>benefits</h4>
+                        <p class="single-ingredient">Bow Pose primarily benefits the chest and back.</p>
+                        <p class="single-ingredient">Opens up the neck, shoulders, and abdomen</p>
+                        <p class="single-ingredient">improves flexibility in the back and encourages balance in the core and chest.</p>
+                    </div>
+                    <!-- <div>
+                        <h4>tools</h4>
+                        <p class="single-tool">Hand Blender</p>
+                        <p class="single-tool">Large Heavy Pot With Lid</p>
+                        <p class="single-tool">Measuring Spoons</p>
+                        <p class="single-tool">Measuring Cups</p>
+                    </div> -->
+                </article>
+            </section>
+        </div>
+    </main>
+    <!-- footer -->
+    
+    <script src="{{ url_for('static', filename='./js/app.js') }}"></script>
+</body>
+
+</html>

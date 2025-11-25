@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    
+    <link rel="stylesheet" href="{{ url_for('static', filename='contact.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='class.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='normalize.css') }}" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='aboutus.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='fontawesome-free-5.15.3-web/css/all.min.css') }}">
+    <!-- <link rel="stylesheet" href="styles.css" /> -->
+</head>
+
+<body>
+    <header class="header">
+        <a href="#" id="logo">YogAI</a>
+    
+        <nav class="navbar">
+            <a href="#">home</a>
+            <a href="#class">class</a>                                              <!--  -->
+            <a href="#aboutus">about</a>
+            <a href="#gallery">gallery</a>
+            <a href="#contact">contact</a>
+        </nav>
+
+        <div class="icon">
+
+            <div id="user" class="fas fa-user">
+                <a href="{{ url_for('gallery') }}">Personalize</a>
+            </div>
+            
+
+        </div>
+
+        <!-- <div class="search-form">
+            <div class="inner-form">
+                <input type="email" name="" id="" placeholder="your email">
+                <input type="password" name="" id="" placeholder="your password">
+            </div>
+        </div> -->
+
+        <!-- <div class="searchbar">
+            <div class="inner-searchbar">
+                <input type="search" placeholder="search......">
+            </div>
+        </div> -->
+
+    </header>
+
+    
+    
+
+    <div id="home" class="back">
+        <div class="mian-home">
+            <div class="inner-home">
+                <img src="{{ url_for('static', filename='images/home/home1.jpg') }}" alt="">
+            </div>
+
+            <div class="inner-home">
+                <div class="inner-content">
+                    <h1>YogAI</h1>
+                    <p>Peace | Mind | Health</p>
+                    <a href="#class">Check out our classes</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="our-classes" id="class">
+
+        <h1>our classes</h1>
+
+        <div class="main-class">
+            <div class="inner-class">
+                <img src="{{ url_for('static', filename='images/home/class.webp') }}" alt="">
+                <div class="class-content">
+                    <h2>Beginner</h2>
+                    <!-- <p>Lt. At, illum veniam. Earum debitis asperiores voluptatem ut nemo harum voluptatibus</p> -->
+                    <a href="{{ url_for('beginner') }}">Start</a>
+                </div>
+            </div>
+
+            <div class="inner-class">
+                <img src="{{ url_for('static', filename='images/home/class.webp') }}" alt="">
+                <div class="class-content">
+                    <h2>Intermediate</h2>
+                    <!-- <p>Lt. At, illum veniam. Earum debitis asperiores voluptatem ut nemo harum voluptatibus</p> -->
+                    <a href="{{ url_for('intermediate') }}">Start</a>
+                </div>
+            </div>
+
+            <div class="inner-class">
+                <img src="{{ url_for('static', filename='images/home/class.webp') }}" alt="">
+                <div class="class-content">
+                    <h2>Advanced</h2>
+                    <!-- <p>Lt. At, illum veniam. Earum debitis asperiores voluptatem ut nemo harum voluptatibus</p> -->
+                    <a href="{{ url_for('advanced') }}">Start</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="our-instructor" id="aboutus">
+        <h1>About us</h1>
+        <div class="main-instructor">
+            <div class="inner-instructor">
+                <div class="inner-content-instructor">
+                    <!-- <h2>best <br> Instructor</h2> -->
+                    <p>"Health is wealth". Good physical and mental health is indispensable for fulfilment of worldly desires & achievement of goals. However, in modern digital era physical & emotional demands are constantly placed upon many areas of life, but on the other side technology has been evolving rapidly which helps human beings to live their lives as comfortably as possible.YogAI is a platform which helps people who are enthusiastic to do yoga as a routine practice by providing a friendly atmosphere </p>
+                    <!-- <a href="#">Read more</a> -->
+                </div>
+
+            </div>
+
+            <div class="inner-instructor">
+                <img src="{{ url_for('static', filename='images/home/about.jpg') }}" alt="">
+            </div>
+        </div>
+    </div>
+
+    <!-- <div class="our-instructor">
+    <div class="main-instructor">
+
+        <div class="inner-instructor">
+            <img src="images/new experience.png" alt="">
+        </div>
+
+        <div class="inner-instructor">
+            <div class="inner-content-instructor">
+                <h2>New<br> Experience</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis, cum non! Eveniet qui doloribus rem ipsa, veritatis culpa </p>
+            <a href="#">Read more</a>
+            </div>
+            
+        </div>
+    </div>
+</div> -->
+
+
+    <div class="our-gallery" id="gallery">
+        <h1>All Asanas</h1>
+        <div class="main-gallery">
+            <div class="inner-gallery">
+                <img src="{{ url_for('static', filename='images/beginner/butterfly.webp') }}" alt="">
+            </div>                                                                  
+
+            <div class="inner-gallery">
+                <img src="{{ url_for('static', filename='images/beginner/camelpose.webp') }}" alt="">
+            </div>
+
+            <div class="inner-gallery">
+                <img src="{{ url_for('static', filename='images/beginner/child.jpg') }}" alt="">
+            </div>
+
+            <!-- <div class="inner-gallery">
+                <img src="images/gallery4.jpg" alt="">
+            </div>
+
+            <div class="inner-gallery">
+                <img src="images/gallery5.jpg" alt="">
+            </div>
+
+            <div class="inner-gallery">
+                <img src="images/gallery6.jpg" alt="">
+            </div> -->
+        </div>
+        <br>
+        <br>
+        <button class="but"><a href="{{ url_for('gallery') }}">Create your personalized list here.....</a></button>
+    </div>
+
+
+
+
+
+
+    <!-- contact us -->
+
+    <div class="contact-us" id="contact">
+        <div class="main-contact">
+            <div class="inner-contact">
+                <h1>Contact us</h1>
+                <div class="inner-form-contact">
+                    <p>
+                        Office : +91-9876543211 <br>
+                        Mail id:primary@gmail.com <br>
+                    </p>
+                    <!-- <input type="text" placeholder="your name">
+                    <input type="email" placeholder="your email">
+                    <textarea name="" id="" cols="30" rows="10"></textarea> -->
+                </div>
+            </div>
+
+            <div class="inner-contact">
+                <img src="{{ url_for('static', filename='images/home/contact.jpg') }}" alt="">
+            </div>
+        </div>
+    </div>
+
+
+    <!-- <script src="script.js"></script> -->
+    <!-- <div class="cart-overlay">
+        <aside class="cart">
+            <button class="cart-close">
+                <i class="fas fa-times"></i>
+            </button>
+            <header>
+                <h3 class="text-slanted">your bag</h3>
+            </header> -->
+    <!-- cart items -->
+    <!-- <div class="cart-items"> -->
+    <!-- single cart item -->
+    <!-- <article class="cart-item">
+                    <img src="https://dl.airtable.com/.attachments/14ac9e946e1a02eb9ce7d632c83f742f/4fd98e64/product-1.jpeg"
+                        class="cart-item-img" alt="product" />
+                    <div class="cart-item-info">
+                        <h5 class="cart-item-name">high-back bench</h5>
+                        <span class="cart-item-price">$19.99</span>
+                        <button class="cart-item-remove-btn">remove</button>
+                    </div>
+
+                    <div>
+                        <button class="cart-item-increase-btn">
+                            <i class="fas fa-chevron-up"></i>
+                        </button>
+                        <span class="cart-item-amount">1</span>
+                        <button class="cart-item-decrease-btn">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+                </article> -->
+    <!-- end of single cart item -->
+    <!-- single cart item -->
+    <!-- <article class="cart-item">
+                    <img src="https://dl.airtable.com/.attachments/da5e17fd71f50578d525dd5f596e407e/d5e88ac8/product-2.jpg"
+                        class="cart-item-img" alt="product" />
+                    <div class="cart-item-info">
+                        <h5 class="cart-item-name">product</h5>
+                        <span class="cart-item-price">$19.99</span>
+                        <button class="cart-item-remove-btn">remove</button>
+                    </div>
+
+                    <div>
+                        <button class="cart-item-increase-btn">
+                            <i class="fas fa-chevron-up"></i>
+                        </button>
+                        <span class="cart-item-amount">1</span>
+                        <button class="cart-item-decrease-btn">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+                </article> -->
+    <!-- end of single cart item -->
+    <!-- </div> -->
+    <!-- footer -->
+    <!-- <footer>
+                <h3 class="cart-total text-slanted">total : $12.99</h3>
+                <button class="cart-checkout btn">checkout</button>
+            </footer>
+        </aside>
+    </div> -->
+    <!-- app.js -->
+    <!-- <script src="js/app.js"></script> -->
+    <!-- <script src="script.js"></script> -->
+
+
+    
+
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+
+</html>

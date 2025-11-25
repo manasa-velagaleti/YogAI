@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Single Recipe || Final</title>
+    <!-- favicon -->
+    <link rel="shortcut icon" href="{{ url_for('static', filename='./assets/favicon.ico') }}" type="image/x-icon" />            <!--check-->
+    <!-- normalize -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='normalize.css') }}" />
+    <!-- font-awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/css/all.min.css" />
+    <!-- main css -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='main.css') }}" />
+</head>
+
+<body>
+    <!-- nav  -->
+    <nav class="navbar">
+        <div class="nav-center">
+            <div class="nav-header">
+                <a href="{{ url_for('ind') }}" class="nav-logo">
+                    <!-- <img src="images/logo.jpg" alt="simply recipes" /> -->
+                    <a href="#" id="logo">YogAI</a>
+                </a>
+                <button class="nav-btn btn">
+                    <i class="fas fa-align-justify"></i>
+                </button>
+            </div>
+            <div class="nav-links">
+                <a href="{{ url_for('ind') }}" class="nav-link"> home </a>
+
+
+
+            </div>
+        </div>
+    </nav>
+    <!-- end of nav -->
+    <main class="page">
+        <div class="recipe-page">
+            <section class="recipe-hero">
+                <img src="{{ url_for('static', filename='images/downdog.jpg') }}" class="img recipe-hero-img" />
+                <article class="recipe-info">
+                    <h2>AdhoMukha Shavanasana</h2>
+                    <p>
+                        Adho mukha savasana is a simple prone resting and restorative posture. It is savasana flipped onto the stomach. The name of the pose comes from the Sanskrit, adho, meaning “downward”; mukha, meaning “face”; sava, meaning “corpse”; and asana, which means “pose” or “posture.”
+                    </p>
+                    
+                </article>
+            </section>
+            <!-- content -->
+            <section class="recipe-content">
+                <article>
+                    <h4>instructions</h4>
+                    <!-- single instruction -->
+                    <div class="single-instruction">
+                        <header>
+                            <p>step 1</p>
+                            <div></div>
+                        </header>
+                        <p>
+                            Start by kneeling on the floor and keep your knees hip-width apart.
+                        </p>
+                    </div>
+                    <!-- end of single instruction -->
+                    <!-- single instruction -->
+                    <div class="single-instruction">
+                        <header>
+                            <p>step 2</p>
+                            <div></div>
+                        </header>
+                        <p>
+                            Bend your upper body forward and place your hands on the floor, with your palms aligned in line with your shoulders. At this point, you should essentially be balancing your body on your knees, feet and palms.
+                        </p>
+                    </div>
+                    <!-- end of single instruction -->
+                    <!-- single instruction -->
+                    <div class="single-instruction">
+                        <header>
+                            <p>step 3</p>
+                            <div></div>
+                        </header>
+                        <p>
+                            From this position, exhale, curl your toes and gently lift your knees off the floor. You should continue to face downward, and your heels should also not be in contact with the floor. This means you will now be balancing your body on your palms and your toes.
+                        </p>
+                    </div>
+                    <div class="single-instruction">
+                        <header>
+                            <p>step 4</p>
+                            <div></div>
+                        </header>
+                        <p>
+                            Keep your knees and elbows bent slightly and take a couple of breaths.
+                        </p>
+                    </div>
+                    <div class="single-instruction">
+                        <header>
+                            <p>step 5</p>
+                            <div></div>
+                        </header>
+                        <p>
+                            Now, lengthen your tailbone and straighten both your elbows and your knees. Bring your heels downward until they touch the floor. At this point, you should feel a nice stretch in your hamstrings.
+                        </p>
+                    </div>
+                    <div class="single-instruction">
+                        <header>
+                            <p>step 6</p>
+                            <div></div>
+                        </header>
+                        <p>
+                            Hold the pose for a while and take a few deep breaths.
+                        </p>
+                    </div>
+                    <div class="single-instruction">
+                        <header>
+                            <p>step 7</p>
+                            <div></div>
+                        </header>
+                        <p>
+                            Then, bend your knees and elbows and get back into the sitting position.
+                        </p>
+                    </div>
+
+                    <!-- end of single instruction -->
+                </article>
+                <article class="second-column">
+                    <div>
+                        <h4>benefits</h4>
+                        <p class="single-ingredient">Strengthens the muscles in your legs</p>
+                        <p class="single-ingredient">Increases the flow of blood to your brain</p>
+                        <p class="single-ingredient">Strengthens your arms and shoulders</p>
+                    </div>
+                    <!-- <div>
+                        <h4>tools</h4>
+                        <p class="single-tool">Hand Blender</p>
+                        <p class="single-tool">Large Heavy Pot With Lid</p>
+                        <p class="single-tool">Measuring Spoons</p>
+                        <p class="single-tool">Measuring Cups</p>
+                    </div> -->
+                </article>
+            </section>
+        </div>
+    </main>
+    <!-- footer -->
+    
+    <script src="{{ url_for('static', filename='./js/app.js') }}"></script>
+</body>
+
+</html>
